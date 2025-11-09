@@ -1,0 +1,173 @@
+.logo {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  left: 120px;
+  top: 42px;
+}
+
+.title {
+  position: absolute;
+  width: 84px;
+  height: 39px;
+  left: 168px;
+  top: 16px;
+  font-family: "Montserrat";
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 140%;
+  color: #fff;
+}
+
+.all-links {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 40px;
+  position: absolute;
+  width: 402px;
+  height: 25px;
+  left: 532px;
+  top: 50px;
+}
+
+.link1 {
+  color: #5454d4;
+  font-family: "Nunito Sans";
+  font-weight: 600;
+  font-size: 18px;
+  text-decoration: none;
+}
+.link2,
+.link3,
+.link4 {
+  color: rgba(255, 255, 255, 0.7);
+  font-family: "Nunito Sans";
+  font-weight: 400;
+  font-size: 18px;
+  text-decoration: none;
+}
+.link1:hover,
+.link2:hover,
+.link3:hover,
+.link4:hover {
+  color: #5454d4;
+}
+.contact-container {
+  position: absolute;
+  top: 40px;
+  left: 1163px;
+  width: 157px;
+  height: 44px;
+}
+.contact-bg {
+  width: 100%;
+  height: 100%;
+  border: 1px solid #fff;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.contact {
+  color: #fff;
+  text-decoration: none;
+  font-family: "Nunito Sans";
+  font-size: 16px;
+}
+.navbar {
+  position: relative;
+  width: 100%;
+  height: 80px;
+  z-index: 1000;
+}
+.hamburger {
+  display: none;
+  position: absolute;
+  right: 24px;
+  top: 28px;
+  cursor: pointer;
+  z-index: 1100;
+}
+.mobile-menu {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .logo {
+    width: 35px;
+    height: 35px;
+    left: 80px;
+    top: 40px;
+  }
+  .title {
+    position: absolute;
+    left: 120px;
+    top: 6px;
+    font-size: 30px;
+  }
+  .all-links,
+  .contact-container {
+    display: none;
+  }
+  .hamburger {
+    display: block;
+    left: 750px;
+    top: 40px;
+  }
+  .mobile-menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: absolute;
+    top: 80px;
+    left: 150px;
+    width: 50%;
+    background: linear-gradient(
+    180deg,
+    rgba(204, 184, 212, 0.21) 0%,
+    rgba(284, 84, 212, 0.0882) 100%
+  );;
+    padding: 20px 0;
+    gap: 18px;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease-in-out;
+  }
+  .mobile-menu.open {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+  .mobile-menu a {
+    color: #fff;
+    text-decoration: none;
+    font-family: "Nunito Sans";
+    font-size: 18px;
+    transition: color 0.2s ease;
+  }
+  .mobile-menu a:hover {
+    color: #5454d4;
+  }
+}
+
+@media (max-width: 768px) {
+  .logo {
+    width: 27px;
+    height: 27px;
+    left: 24px;
+    top: 24px;
+  }
+  .title {
+    position: absolute;
+    left: 60px;
+    top: 0;
+    font-size: 24px;
+  }
+  .hamburger {
+    display: block;
+    left: 310px;
+    top: 25px;
+  }
+}
+

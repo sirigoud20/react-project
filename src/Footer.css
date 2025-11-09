@@ -1,0 +1,187 @@
+.footer-logo {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  left: 120px;
+  top: 4293px;
+}
+
+.footer-title {
+  position: absolute;
+  width: 84px;
+  height: 39px;
+  left: 168px;
+  top: 4266px;
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 140%;
+  color: #ffffff;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 0;
+  position: absolute;
+  width: 432px;
+  height: 25px;
+  left: 550px;
+  top: 4300px;
+}
+
+.support-link {
+  width: 66px;
+  height: 25px;
+  font-family: "Nunito Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 25px;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.7);
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+.privacy-link {
+  width: 111px;
+  height: 25px;
+  font-family: "Nunito Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 25px;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.7);
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+}
+
+.terms-link {
+  width: 175px;
+  font-family: "Nunito Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 25px;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.7);
+  flex: none;
+  order: 2;
+  flex-grow: 0;
+}
+
+.footer-text {
+  position: absolute;
+  width: 285px;
+  height: 38px;
+  left: 1035px;
+  top: 4278px;
+  font-family: "Nunito Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 38px;
+  text-align: right;
+  letter-spacing: -0.500211px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+@media (max-width: 1024px) {
+  .footer-logo {
+    width: 35px;
+    height: 35px;
+    top: 4800px;
+    left: 360px;
+    transform: rotate(-0.2deg);
+    flex: none;
+    order: 0;
+    flex-grow: 0;
+  }
+  .footer-title {
+    width: 84px;
+    height: 34px;
+    left: 405px;
+    top: 4768px;
+    font-size: 35px;
+    line-height: 34px;
+    transform: rotate(-0.2deg);
+  }
+  .footer-links {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+    gap: 40px;
+    width: 640px;
+    height: 450px;
+    transform: rotate(-0.2deg);
+    flex: none;
+    order: 1;
+    flex-grow: 0;
+    top: 4780px;
+    left: 110px;
+  }
+  .support-link,
+  .privacy-link,
+  .terms-link {
+    font-size: 24px;
+    line-height: 30px;
+    white-space: nowrap;
+  }
+  .footer-text {
+    width: 400px;
+    height: 28px;
+    top: 5150px;
+    left: 240px;
+    font-size: 24px;
+    line-height: 28px;
+    color: #ffffff;
+    transform: rotate(-0.2deg);
+  }
+  .footer-text::after {
+    content: "";
+    display: block;
+    height: 120px;  
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-logo {
+    width: 27px;
+    height: 27px;
+    top: 4896.18px;
+    left: 140px;
+  }
+  .footer-title {
+    left: 170px;
+    top: 4865px;
+    font-size: 28px;
+  }
+  .footer-links {
+    width: 185px;
+    height: 450px;
+    top: 4835px;
+    left: 110px;
+  }
+    .support-link,
+  .privacy-link,
+  .terms-link {
+    font-size: 18px;
+    line-height: 30px;
+  }
+  .footer-text {
+    width: 269px;
+    height: 28px;
+    top: 5170px;
+    left: 70px;
+    font-size: 18px;
+  }
+}

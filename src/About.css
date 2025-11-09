@@ -1,0 +1,138 @@
+.about-title {
+  position: absolute;
+  width: 588px;
+  height: 140px;
+  left: 120px;
+  top: 930px;
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 60px;
+  line-height: 70px;
+  color: #ffffff;
+}
+
+.about-text {
+  position: absolute;
+  width: 588px;
+  height: 78px;
+  left: 732px;
+  top: 971px;
+  font-family: "Nunito Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 21px;
+  line-height: 39px;
+  letter-spacing: -0.656526px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.bg-img {
+  position: absolute;
+  width: 1200px;
+  height: 670px;
+  left: 120px;
+  top: 1161px;
+}
+.oval {
+  position: absolute;
+  width: 124px;
+  height: 124px;
+  left: 658px;
+  top: 1434px;
+  border-radius: 50%;
+  background: #5454d4;
+  z-index: 1;
+}
+.play-icon {
+  position: absolute;
+  width: 0;
+  height: 0;
+  left: 710px;
+  top: 1485px;
+  z-index: 1;
+  border-left: 20px solid white;
+  border-top: 12px solid transparent;
+  border-bottom: 12px solid transparent;
+}
+
+@media (max-width: 1024px) {
+  .about-title {
+    width: 650px;
+    height: 108px;
+    left: 75px;
+    top: 900px;
+    font-weight: 700;
+    font-size: 38px;
+    line-height: 150%;
+    transform: rotate(-0.2deg);
+  }
+  .about-text {
+    width: 750px;
+    height: 48px;
+    left: 75px;
+    top: 1020px;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 150%;
+    letter-spacing: 0.1px;
+    transform: rotate(-0.2deg);
+  }
+  .bg-img {
+    width: 740px;
+    height: 400px;
+    left: 50px;
+    top: 1200px;
+    transform: rotate(-0.2deg);
+  }
+  .oval {
+    width: 60px;
+    height: 60px;
+    left: 430px;
+    top: 1380px;
+    transform: rotate(-0.2deg);
+  }
+  .play-icon {
+    border-left: 14px solid white;
+    border-top: 12px solid transparent;
+    border-bottom: 12px solid transparent;
+    left: 456px;
+    top: 1398px;
+    transform: rotate(-0.2deg);
+  }
+}
+
+@media (max-width: 768px) {
+  .about-title {
+    width: 328px;
+    left: 28px;
+    top: 1154.08px;
+    font-size: 36px;
+  }
+  .about-text {
+    width: 345px;
+    left: 28.48px;
+    top: 1292.08px;
+    font-size: 16px;
+  }
+  .bg-img {
+    width: 348px;
+    height: 184px;
+    left: 28.82px;
+    top: 1390.07px;
+  }
+  .oval {
+    width: 40px;
+    height: 40px;
+    left: 173.07px;
+    top: 1462.57px;
+  }
+  .play-icon {
+    border-left: 10px solid white;
+    border-top: 8px solid transparent;
+    border-bottom: 8px solid transparent;
+    left: 188.12px;
+    top: 1476.62px;
+  }
+}
+ 

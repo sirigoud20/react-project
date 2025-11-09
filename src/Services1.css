@@ -1,0 +1,267 @@
+.service-section {
+  position: absolute;
+  width: 1200px;
+  height: 814px;
+  left: 120px;
+  top: 1981px;
+}
+
+.service-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  color: white;
+}
+
+.service-title {
+  position: relative;
+  width: 750px;
+  height: 140px;
+  margin: 0 auto 60px;
+  font-family: "Montserrat";
+  font-weight: 700;
+  font-size: 60px;
+  line-height: 70px;
+  text-align: center;
+  color: #ffffff;
+  word-wrap: break-word;
+}
+
+.add-2 {
+  position: absolute;
+  width: 42px;
+  height: 42px;
+  left: 1152px;
+  top: 90px;
+  transform: rotate(-31.42deg);
+}
+
+.add-3 {
+  position: absolute;
+  width: 42px;
+  height: 42px;
+  left: -25px;
+  top: 780px;
+  transform: rotate(25.34deg);
+}
+
+.tri1-svg {
+  box-sizing: border-box;
+  position: absolute;
+  width: 73px;
+  height: 73px;
+  left: 75px;
+  top: -15px;
+  transform: rotate(0deg);
+}
+
+.tri2-svg {
+  box-sizing: border-box;
+  position: absolute;
+  width: 73px;
+  height: 78px;
+  left: 80px;
+  top: 0px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 90px 60px;
+  justify-items: center;
+  align-items: start;
+  margin-top: 60px;
+}
+
+.service-card {
+  text-align: center;
+  width: 280px;
+}
+
+.icon-bg {
+  width: 69px;
+  height: 69px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+
+.service-icon {
+  width: 32px;
+  height: 32px;
+  display: inline-block;
+  object-fit: contain;
+  transform: translateY(0px);
+}
+
+.services-grid .service-card .service-name {
+  font-family: "Nunito Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 25px !important;
+  line-height: 38px !important;
+  text-align: center;
+  letter-spacing: -0.750316px;
+  color: #ffffff !important;
+  margin-bottom: 10px;
+}
+.services-grid .service-card .service-desc {
+  font-family: "Nunito Sans", sans-serif;
+  font-weight: 400;
+  font-size: 18px !important;
+  line-height: 28px !important;
+  color: rgba(255, 255, 255, 0.7) !important;
+  width: 285px;
+  text-align: center;
+  margin: 0 auto;
+}
+
+@media (max-width: 1024px) {
+  .service-section {
+    width: 912px;
+    height: auto;
+    left: 10px;
+    top: 1713.99px;
+    transform: rotate(-0.2deg);
+  }
+
+  .service-title {
+    width: 480px;
+    height: 108px;
+    font-size: 34px;
+    line-height: 150%;
+    transform: rotate(-0.2deg);
+    left: -20px;
+    margin-bottom: 60px;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 80px 0px;
+    justify-items: center;
+    align-items: start;
+    margin-top: 60px;
+    width: 95%;
+    height: auto;
+  }
+
+  .service-card {
+    width: 280px;
+    text-align: center;
+  }
+
+  .icon-bg {
+    width: 69px;
+    height: 69px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 40px;
+  }
+
+  .service-icon {
+    width: 32px;
+    height: 32px;
+    transform: translateY(0px);
+  }
+
+  .services-grid .service-card .service-name {
+    font-size: 27px !important;
+    line-height: 38px !important;
+  }
+  .services-grid .service-card .service-desc {
+    font-size: 20px !important;
+    line-height: 28px !important;
+    width: 320px;
+  }
+
+  .tri1-svg {
+    width: 48px;
+    height: 48px;
+    left: 100px;
+    top: -10px;
+  }
+
+  .tri2-svg {
+    width: 48px;
+    height: 48px;
+    left: 103px;
+    top: 0;
+  }
+
+  .add-2 {
+    width: 32px;
+    height: 32px;
+    left: 750px;
+    top: 70px;
+    transform: rotate(-0.2deg);
+  }
+
+  .add-3 {
+    width: 32px;
+    height: 32px;
+    left: 20px;
+    top: 1020px;
+    transform: rotate(-0.2deg);
+  }
+}
+@media (max-width: 768px) {
+  .service-section {
+    width: 375px;
+    height: 2042px;
+    left: 18px;
+    top: 1713.99px;
+    margin: 0 auto;
+  }
+  .service-title {
+    width: 375px;
+  }
+  .services-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 80px;
+    height: 1700px;
+    margin-top: 40px;
+  }
+  .icon-bg{
+    transform: translateY(0px);
+  }
+  
+  .services-grid .service-card .service-name {
+    font-size: 24px !important;
+  }
+  .services-grid .service-card .service-desc {
+    font-size: 18px !important;
+    line-height: 28px !important;
+    width: 320px;
+  }
+  .tri1-svg {
+    width: 45.64px;
+    height: 45.64px;
+    left: 30px;
+    top: -80px;
+  }
+  .tri2-svg {
+    width: 45.64px;
+    height: 45.64px;
+    left: 33px;
+    top: -70px;
+  }
+  .add-2 {
+    width: 28px;
+    height: 28px;
+    left: 340px;
+    top: 100px;
+  }
+  .add-3 {
+    width: 28px;
+    height: 28px;
+    left: 20px;
+    top: 1900px;
+  }
+}

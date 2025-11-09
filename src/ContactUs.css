@@ -1,0 +1,164 @@
+.contactUs-bg {
+  position: absolute;
+  width: 1440px;
+  height: 530px;
+  left: 0px;
+  top: 3737px;
+  background: rgba(30, 30, 32, 0.5);
+  border: none;
+}
+
+.contact-title {
+  position: absolute;
+  width: 826px;
+  height: 132px;
+  left: 120px;
+  top: 3924px;
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 60px;
+  line-height: 66px;
+  color: #ffffff;
+}
+.contact-ellipse1 {
+  box-sizing: border-box;
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  left: 159px;
+  top: 4180px;
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+}
+
+.contact-ellipse2 {
+  box-sizing: border-box;
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  left: 170px;
+  top: 4200px;
+  border: 1px solid #ffffff;
+  border-radius: 50%;
+}
+
+.add-4 {
+  position: absolute;
+  width: 42px;
+  height: 42px;
+  left: 1268px;
+  top: 3806px;
+}
+
+.contact-btn {
+  position: absolute;
+  width: 201px;
+  height: 60px;
+  left: 1119px;
+  top: 4018px;
+
+  background: #5454d4;
+  border-radius: 4px;
+  color: #ffffff;
+  font-family: "Nunito Sans", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 21px;
+  line-height: 29px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+@media (max-width: 1024px) {
+  .contact-title {
+    width: 550px;
+    height: 162px;
+    left: 75px;
+    top: 4260px;
+    font-size: 36px;
+    line-height: 150%;
+    transform: rotate(-0.2deg);
+    letter-spacing: 0.001em;
+    word-spacing: -0.1em;
+  }
+  .contactUs-bg {
+    width: 912px;
+    height: 516px;
+    left: 0;
+    top: 4120px;
+    transform: rotate(-0.2deg);
+  }
+  .contact-btn {
+    width: 190px;
+    height: 60px;
+    left: 620px;
+    top: 4420px;
+    font-size: 22px;
+  }
+  .contact-ellipse1 {
+    width: 40px;
+    height: 40px;
+    left: 95px;
+    top: 4500px;
+    transform: rotate(-0.2deg);
+  }
+  .contact-ellipse2 {
+    width: 40px;
+    height: 40px;
+    left: 102.75px;
+    top: 4513.97px;
+    transform: rotate(-0.2deg);
+  }
+  .add-4 {
+    width: 40px;
+    height: 40px;
+    left: 750px;
+    top: 4200px;
+    transform: rotate(-0.2deg);
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-title {
+    width: 350px;
+    left: 32px;
+    top: 4440px;
+  }
+  .contactUs-bg {
+    width: 412px;
+    height: 416px;
+    top: 4400px;
+  }
+  .contact-btn {
+    width: 174px;
+    height: 54px;
+    left: 28px;
+    top: 4680px;
+    font-size: 18px;
+  }
+  .contact-ellipse1 {
+    width: 32px;
+    height: 32px;
+    left: 10px;
+    top: 4760px;
+  }
+  .contact-ellipse2 {
+    width: 32px;
+    height: 32px;
+    left: 18.54px;
+    top: 4771.35px;
+  }
+  .add-4 {
+    width: 32px;
+    height: 32px;
+    left: 300px;
+    top: 4352.1px;
+  }
+}
+
